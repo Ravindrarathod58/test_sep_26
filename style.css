@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Modak&family=Noto+Sans+Khudawadi&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Playwrite+FR+Trad:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sekuya&family=Space+Grotesk:wght@300..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  /* border: 1px solid; */
+  min-height: 70px;
+  margin: 10px;
+}
+/* 
+1d layout -> row / column
+display : flex -> flexbox layout ( converts the container to flexible container)
+   container 
+   display : flex -> childs becomes inline-block
+
+*/
+/* .top_btns {
+  display: inline-block;
+}
+.top_location {
+  display: inline-block;
+} */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* border: 1px solid red; */
+  height: 70px;
+}
+.top_btns button {
+  height: 50px;
+  width: 150px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  /* margin-right: 20px; */
+}
+.top_location p {
+  display: flex;
+  /* border: 1px solid; */
+  align-items: center;
+  justify-content: center;
+}
+.top_btns button:first-child {
+  background-color: yellow;
+}
+.bottom {
+  /* border: 1px solid; */
+  height: 70px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.search {
+  border: 1px solid blue;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 60%;
+  padding-left: 10px;
+  gap: 10px;
+  border-radius: 10px;
+}
+.search input {
+  width: 90%;
+  height: 50px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+}
+.controls {
+  /* border: 1px solid; */
+  width: 30%;
+  display: flex;
+
+  justify-content: space-around;
+}
+.controls p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card-container {
+  /* 
+        block -> takes the entire width 
+        inline -> only takes the content width and not allows to change height and width
+        inline-block -> takes only the content width but allows the height and width
+        flex -> Allows to create 1d layouts
+        grid -> allows to create 2d layouts
+    
+    */
+  display: inline-block;
+  margin: 10px;
+  height: 500px;
+  width: 400px;
+  /* border: 1px solid; */
+  padding: 15px;
+}
+.card-image {
+  background-color: rgba(128, 128, 128, 0.403);
+  border-radius: 10px;
+  padding: 10px;
+  height: 80%;
+}
+.card-image img {
+  width: 100%;
+  height: 85%;
+  border-radius: 10px;
+}
+
+.first {
+  /* border: 1px solid; */
+  padding: 3px;
+  border-radius: 5px;
+  color: white;
+  background-image: linear-gradient(
+    to right,
+    rgb(233, 37, 154),
+    rgb(245, 115, 2)
+  );
+}
+
+.second {
+  background-color: white;
+  border-radius: 5px;
+  padding: 3px;
+}
+
+.third {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
